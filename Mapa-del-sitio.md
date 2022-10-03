@@ -1,4 +1,2 @@
 
-
-
-![Mapa del sitio](https://user-images.githubusercontent.com/98530951/193485816-01dd3484-79a9-4423-90e7-e93897a16b85.png)
+![Mapa del sitio](https://user-images.githubusercontent.com/98530951/193486214-b1ce1f82-7cfc-43ad-8004-2c72429bd6d4.png)

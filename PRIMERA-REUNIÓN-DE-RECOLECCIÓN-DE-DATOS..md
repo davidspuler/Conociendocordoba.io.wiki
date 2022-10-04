@@ -1,0 +1,3 @@
+El 11/09/2022, se desarrolló una reunión grupal, abordando en primera medida, la recepción de ideas como posibles proyectos a realizar, seleccionando entre las distintas propuestas DOS (02) potenciales proyectos, los cuales podrían ser enriquecedoras para los flamantes usuarios.
+
+ Tratándose el primero de ellos, sobre una página web de un instituto educativo “Natural”, con orientación al cuidado del medio ambiente, y contención e inclusión a los niños/as con distintas capacidades; y el segundo de ellos se planteó un proyecto sobre una empresa dedicada al turismo de la Ciudad de Córdoba, aguardando la posterior aprobación de uno de ellos como potencial proyectos de desarrollo de software. 

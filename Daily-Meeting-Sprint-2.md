@@ -36,3 +36,10 @@
 * Participacion parcial del grupo.
 * Se avanza en el diseño de la pagina WordPress.
 * Se fija fecha para nueva reunion de grupo para revisar los avances en el trabajo el dia 13/11/2022. 
+
+## Resumen de la video llamada del dia 13/11/2022
+
+* Se realiza un control de que todas las actividades hayan sido realizadas.
+* Se hace una puesta en comun sobre el trabajo realizado.
+* Se organiza como se va a realizar la grabación del vídeo de defensa del trabajo.
+* Se realiza la grabación del vídeo.
